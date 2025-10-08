@@ -1,0 +1,802 @@
+[
+    {
+        "timestamp": "2025-10-02T12:00:00Z",
+        "test_name": "Logout Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 101.4,
+        "pass_percentage": 21.61
+    },
+    {
+        "timestamp": "2025-10-02T12:15:00Z",
+        "test_name": "Refund Process",
+        "test_suite": "Payment",
+        "result": "aborted",
+        "duration": 256.09,
+        "pass_percentage": 66.39
+    },
+    {
+        "timestamp": "2025-10-02T12:30:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 297.28,
+        "pass_percentage": 76.79
+    },
+    {
+        "timestamp": "2025-10-02T12:45:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "fail",
+        "duration": 247.25,
+        "pass_percentage": 25.77
+    },
+    {
+        "timestamp": "2025-10-02T13:00:00Z",
+        "test_name": "Create User",
+        "test_suite": "User Management",
+        "result": "fail",
+        "duration": 133.86,
+        "pass_percentage": 29.13
+    },
+    {
+        "timestamp": "2025-10-02T13:15:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "aborted",
+        "duration": 193.74,
+        "pass_percentage": 26.65
+    },
+    {
+        "timestamp": "2025-10-02T13:30:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 201.34,
+        "pass_percentage": 80.2
+    },
+    {
+        "timestamp": "2025-10-02T13:45:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 125.21,
+        "pass_percentage": 70.66
+    },
+    {
+        "timestamp": "2025-10-02T14:00:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 182.61,
+        "pass_percentage": 3.61
+    },
+    {
+        "timestamp": "2025-10-02T14:15:00Z",
+        "test_name": "Login Test",
+        "test_suite": "Authentication",
+        "result": "pass",
+        "duration": 250.06,
+        "pass_percentage": 98.53
+    },
+    {
+        "timestamp": "2025-10-02T14:30:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 122.74,
+        "pass_percentage": 66.27
+    },
+    {
+        "timestamp": "2025-10-02T14:45:00Z",
+        "test_name": "Refund Process",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 155.83,
+        "pass_percentage": 85.05
+    },
+    {
+        "timestamp": "2025-10-02T15:00:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 146.42,
+        "pass_percentage": 70.09
+    },
+    {
+        "timestamp": "2025-10-02T15:15:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 139.16,
+        "pass_percentage": 64.05
+    },
+    {
+        "timestamp": "2025-10-02T15:30:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 186.39,
+        "pass_percentage": 82.02
+    },
+    {
+        "timestamp": "2025-10-02T15:45:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 157.58,
+        "pass_percentage": 67.83
+    },
+    {
+        "timestamp": "2025-10-02T16:00:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 265.45,
+        "pass_percentage": 87.09
+    },
+    {
+        "timestamp": "2025-10-02T16:15:00Z",
+        "test_name": "Export CSV",
+        "test_suite": "Reporting",
+        "result": "aborted",
+        "duration": 281.5,
+        "pass_percentage": 11.29
+    },
+    {
+        "timestamp": "2025-10-02T16:30:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 197.81,
+        "pass_percentage": 61.29
+    },
+    {
+        "timestamp": "2025-10-02T16:45:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 133.73,
+        "pass_percentage": 85.36
+    },
+    {
+        "timestamp": "2025-10-02T17:00:00Z",
+        "test_name": "Update Profile",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 166.64,
+        "pass_percentage": 83.28
+    },
+    {
+        "timestamp": "2025-10-02T17:15:00Z",
+        "test_name": "Token Refresh Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 263.22,
+        "pass_percentage": 49.49
+    },
+    {
+        "timestamp": "2025-10-02T17:30:00Z",
+        "test_name": "Token Refresh Test",
+        "test_suite": "Authentication",
+        "result": "aborted",
+        "duration": 250.35,
+        "pass_percentage": 14.58
+    },
+    {
+        "timestamp": "2025-10-02T17:45:00Z",
+        "test_name": "Login Test",
+        "test_suite": "Authentication",
+        "result": "pass",
+        "duration": 172.48,
+        "pass_percentage": 74.96
+    },
+    {
+        "timestamp": "2025-10-02T18:00:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 289.28,
+        "pass_percentage": 60.96
+    },
+    {
+        "timestamp": "2025-10-02T18:15:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 126.47,
+        "pass_percentage": 67.58
+    },
+    {
+        "timestamp": "2025-10-02T18:30:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 129.25,
+        "pass_percentage": 66.63
+    },
+    {
+        "timestamp": "2025-10-02T18:45:00Z",
+        "test_name": "Create User",
+        "test_suite": "User Management",
+        "result": "fail",
+        "duration": 222.29,
+        "pass_percentage": 44.86
+    },
+    {
+        "timestamp": "2025-10-02T19:00:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "fail",
+        "duration": 247.2,
+        "pass_percentage": 20.69
+    },
+    {
+        "timestamp": "2025-10-02T19:15:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "fail",
+        "duration": 148.85,
+        "pass_percentage": 55.11
+    },
+    {
+        "timestamp": "2025-10-02T19:30:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 155.5,
+        "pass_percentage": 79.69
+    },
+    {
+        "timestamp": "2025-10-02T19:45:00Z",
+        "test_name": "Login Test",
+        "test_suite": "Authentication",
+        "result": "pass",
+        "duration": 100.07,
+        "pass_percentage": 91.62
+    },
+    {
+        "timestamp": "2025-10-02T20:00:00Z",
+        "test_name": "Logout Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 191.55,
+        "pass_percentage": 49.66
+    },
+    {
+        "timestamp": "2025-10-02T20:15:00Z",
+        "test_name": "Credit Card Payment",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 284.97,
+        "pass_percentage": 38.96
+    },
+    {
+        "timestamp": "2025-10-02T20:30:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "aborted",
+        "duration": 159.34,
+        "pass_percentage": 59.04
+    },
+    {
+        "timestamp": "2025-10-02T20:45:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "fail",
+        "duration": 237.12,
+        "pass_percentage": 20.26
+    },
+    {
+        "timestamp": "2025-10-02T21:00:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 265.19,
+        "pass_percentage": 71.62
+    },
+    {
+        "timestamp": "2025-10-02T21:15:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 163.21,
+        "pass_percentage": 99.96
+    },
+    {
+        "timestamp": "2025-10-02T21:30:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 111.91,
+        "pass_percentage": 61.72
+    },
+    {
+        "timestamp": "2025-10-02T21:45:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "aborted",
+        "duration": 110.72,
+        "pass_percentage": 12.24
+    },
+    {
+        "timestamp": "2025-10-02T22:00:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 209.63,
+        "pass_percentage": 92.69
+    },
+    {
+        "timestamp": "2025-10-02T22:15:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 166.7,
+        "pass_percentage": 86.77
+    },
+    {
+        "timestamp": "2025-10-02T22:30:00Z",
+        "test_name": "Credit Card Payment",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 229.29,
+        "pass_percentage": 49.14
+    },
+    {
+        "timestamp": "2025-10-02T22:45:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "aborted",
+        "duration": 101.12,
+        "pass_percentage": 36.54
+    },
+    {
+        "timestamp": "2025-10-02T23:00:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "fail",
+        "duration": 123.75,
+        "pass_percentage": 10.37
+    },
+    {
+        "timestamp": "2025-10-02T23:15:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 156.86,
+        "pass_percentage": 99.72
+    },
+    {
+        "timestamp": "2025-10-02T23:30:00Z",
+        "test_name": "Update Profile",
+        "test_suite": "User Management",
+        "result": "fail",
+        "duration": 199.25,
+        "pass_percentage": 8.81
+    },
+    {
+        "timestamp": "2025-10-02T23:45:00Z",
+        "test_name": "Logout Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 238.15,
+        "pass_percentage": 54.34
+    },
+    {
+        "timestamp": "2025-10-03T00:00:00Z",
+        "test_name": "Token Refresh Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 261.6,
+        "pass_percentage": 4.16
+    },
+    {
+        "timestamp": "2025-10-03T00:15:00Z",
+        "test_name": "Token Refresh Test",
+        "test_suite": "Authentication",
+        "result": "pass",
+        "duration": 236.16,
+        "pass_percentage": 81.98
+    },
+    {
+        "timestamp": "2025-10-03T00:30:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "fail",
+        "duration": 264.65,
+        "pass_percentage": 36.01
+    },
+    {
+        "timestamp": "2025-10-03T00:45:00Z",
+        "test_name": "Login Test",
+        "test_suite": "Authentication",
+        "result": "pass",
+        "duration": 204.54,
+        "pass_percentage": 70.4
+    },
+    {
+        "timestamp": "2025-10-03T01:00:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "fail",
+        "duration": 164.88,
+        "pass_percentage": 17.97
+    },
+    {
+        "timestamp": "2025-10-03T01:15:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "fail",
+        "duration": 294.1,
+        "pass_percentage": 46.46
+    },
+    {
+        "timestamp": "2025-10-03T01:30:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 246.03,
+        "pass_percentage": 75.74
+    },
+    {
+        "timestamp": "2025-10-03T01:45:00Z",
+        "test_name": "Refund Process",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 160.56,
+        "pass_percentage": 34.72
+    },
+    {
+        "timestamp": "2025-10-03T02:00:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 164.72,
+        "pass_percentage": 68.94
+    },
+    {
+        "timestamp": "2025-10-03T02:15:00Z",
+        "test_name": "Refund Process",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 151.14,
+        "pass_percentage": 75.22
+    },
+    {
+        "timestamp": "2025-10-03T02:30:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 251.82,
+        "pass_percentage": 84.44
+    },
+    {
+        "timestamp": "2025-10-03T02:45:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 124.36,
+        "pass_percentage": 83.89
+    },
+    {
+        "timestamp": "2025-10-03T03:00:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "fail",
+        "duration": 163.32,
+        "pass_percentage": 18.43
+    },
+    {
+        "timestamp": "2025-10-03T03:15:00Z",
+        "test_name": "Logout Test",
+        "test_suite": "Authentication",
+        "result": "pass",
+        "duration": 213.22,
+        "pass_percentage": 66.57
+    },
+    {
+        "timestamp": "2025-10-03T03:30:00Z",
+        "test_name": "Export CSV",
+        "test_suite": "Reporting",
+        "result": "aborted",
+        "duration": 250.13,
+        "pass_percentage": 65.56
+    },
+    {
+        "timestamp": "2025-10-03T03:45:00Z",
+        "test_name": "Token Refresh Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 296.22,
+        "pass_percentage": 36.62
+    },
+    {
+        "timestamp": "2025-10-03T04:00:00Z",
+        "test_name": "Create User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 252.9,
+        "pass_percentage": 89.52
+    },
+    {
+        "timestamp": "2025-10-03T04:15:00Z",
+        "test_name": "Credit Card Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 114.93,
+        "pass_percentage": 75.86
+    },
+    {
+        "timestamp": "2025-10-03T04:30:00Z",
+        "test_name": "Export CSV",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 297.23,
+        "pass_percentage": 87.37
+    },
+    {
+        "timestamp": "2025-10-03T04:45:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 181.91,
+        "pass_percentage": 81.75
+    },
+    {
+        "timestamp": "2025-10-03T05:00:00Z",
+        "test_name": "Export CSV",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 274.03,
+        "pass_percentage": 83.61
+    },
+    {
+        "timestamp": "2025-10-03T05:15:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 123.23,
+        "pass_percentage": 96.11
+    },
+    {
+        "timestamp": "2025-10-03T05:30:00Z",
+        "test_name": "Credit Card Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 232.04,
+        "pass_percentage": 66.03
+    },
+    {
+        "timestamp": "2025-10-03T05:45:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 278.58,
+        "pass_percentage": 91.45
+    },
+    {
+        "timestamp": "2025-10-03T06:00:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "fail",
+        "duration": 211.24,
+        "pass_percentage": 6.89
+    },
+    {
+        "timestamp": "2025-10-03T06:15:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "fail",
+        "duration": 270.18,
+        "pass_percentage": 23.04
+    },
+    {
+        "timestamp": "2025-10-03T06:30:00Z",
+        "test_name": "Logout Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 158.48,
+        "pass_percentage": 6.07
+    },
+    {
+        "timestamp": "2025-10-03T06:45:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 125.47,
+        "pass_percentage": 66.9
+    },
+    {
+        "timestamp": "2025-10-03T07:00:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "fail",
+        "duration": 280.92,
+        "pass_percentage": 60.6
+    },
+    {
+        "timestamp": "2025-10-03T07:15:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 269.32,
+        "pass_percentage": 93.24
+    },
+    {
+        "timestamp": "2025-10-03T07:30:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 116.26,
+        "pass_percentage": 91.52
+    },
+    {
+        "timestamp": "2025-10-03T07:45:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 275.88,
+        "pass_percentage": 65.71
+    },
+    {
+        "timestamp": "2025-10-03T08:00:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "aborted",
+        "duration": 258.04,
+        "pass_percentage": 63.77
+    },
+    {
+        "timestamp": "2025-10-03T08:15:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 241.66,
+        "pass_percentage": 99.47
+    },
+    {
+        "timestamp": "2025-10-03T08:30:00Z",
+        "test_name": "Update Profile",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 119.29,
+        "pass_percentage": 60.36
+    },
+    {
+        "timestamp": "2025-10-03T08:45:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 126.47,
+        "pass_percentage": 73.17
+    },
+    {
+        "timestamp": "2025-10-03T09:00:00Z",
+        "test_name": "Push Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 113.49,
+        "pass_percentage": 88.49
+    },
+    {
+        "timestamp": "2025-10-03T09:15:00Z",
+        "test_name": "Login Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 280.1,
+        "pass_percentage": 64.38
+    },
+    {
+        "timestamp": "2025-10-03T09:30:00Z",
+        "test_name": "Email Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 293.0,
+        "pass_percentage": 99.88
+    },
+    {
+        "timestamp": "2025-10-03T09:45:00Z",
+        "test_name": "Refund Process",
+        "test_suite": "Payment",
+        "result": "aborted",
+        "duration": 207.0,
+        "pass_percentage": 34.06
+    },
+    {
+        "timestamp": "2025-10-03T10:00:00Z",
+        "test_name": "Generate Report",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 157.52,
+        "pass_percentage": 66.03
+    },
+    {
+        "timestamp": "2025-10-03T10:15:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 113.29,
+        "pass_percentage": 41.28
+    },
+    {
+        "timestamp": "2025-10-03T10:30:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 185.04,
+        "pass_percentage": 66.32
+    },
+    {
+        "timestamp": "2025-10-03T10:45:00Z",
+        "test_name": "Delete User",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 176.55,
+        "pass_percentage": 68.27
+    },
+    {
+        "timestamp": "2025-10-03T11:00:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 261.14,
+        "pass_percentage": 61.16
+    },
+    {
+        "timestamp": "2025-10-03T11:15:00Z",
+        "test_name": "Update Profile",
+        "test_suite": "User Management",
+        "result": "pass",
+        "duration": 237.32,
+        "pass_percentage": 81.0
+    },
+    {
+        "timestamp": "2025-10-03T11:30:00Z",
+        "test_name": "Logout Test",
+        "test_suite": "Authentication",
+        "result": "fail",
+        "duration": 132.4,
+        "pass_percentage": 63.97
+    },
+    {
+        "timestamp": "2025-10-03T11:45:00Z",
+        "test_name": "PayPal Payment",
+        "test_suite": "Payment",
+        "result": "fail",
+        "duration": 285.79,
+        "pass_percentage": 8.37
+    },
+    {
+        "timestamp": "2025-10-03T12:00:00Z",
+        "test_name": "Filter Data",
+        "test_suite": "Reporting",
+        "result": "fail",
+        "duration": 196.26,
+        "pass_percentage": 38.9
+    },
+    {
+        "timestamp": "2025-10-03T12:15:00Z",
+        "test_name": "Credit Card Payment",
+        "test_suite": "Payment",
+        "result": "pass",
+        "duration": 174.94,
+        "pass_percentage": 66.97
+    },
+    {
+        "timestamp": "2025-10-03T12:30:00Z",
+        "test_name": "Export CSV",
+        "test_suite": "Reporting",
+        "result": "pass",
+        "duration": 201.85,
+        "pass_percentage": 74.16
+    },
+    {
+        "timestamp": "2025-10-03T12:45:00Z",
+        "test_name": "SMS Notification",
+        "test_suite": "Notifications",
+        "result": "pass",
+        "duration": 233.54,
+        "pass_percentage": 83.32
+    }
+]
